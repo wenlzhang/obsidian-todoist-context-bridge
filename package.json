@@ -38,5 +38,12 @@
     "dependencies": {
         "@doist/todoist-api-typescript": "^6.10.0",
         "moment": "^2.29.4"
+    },
+    "overrides": {
+        "@doist/todoist-api-typescript": {
+            "zod": "4.6.6",
+            "form-data": "4.0.6",
+            "uuid": "11.1.1"
+        }
     }
 }
